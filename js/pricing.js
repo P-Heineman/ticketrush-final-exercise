@@ -2,7 +2,7 @@
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מכסה ללקוחה רגילה
-const MEMBER_MAX_TICKETS = 4;
+const MEMBER_MAX_TICKETS = 6;
 const MEMBER_DISCOUNT = 0.20;
 
 function maxTickets(isMember = false) {
